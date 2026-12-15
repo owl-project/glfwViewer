@@ -289,6 +289,8 @@ endif()
 #--------------------------------------------------------------------
 if (_GLFW_COCOA)
 
+    enable_language(OBJC)
+
     list(APPEND glfw_LIBRARIES
         "-framework Cocoa"
         "-framework IOKit"
